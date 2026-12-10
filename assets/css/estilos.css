@@ -1,134 +1,161 @@
-/* Paleta accesible de alto contraste para sector salud */
+/* Estilos generales */
 body {
     background-color: #f4f7f9;
-    color: #1e293b; /* Texto oscuro para máxima legibilidad */
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
 }
 
-/* Logo del encabezado */
-.logo-clinica {
+/* Encabezado */
+.encabezado {
+    background-color: #0d3b66;
+    padding: 15px 0;
+    margin-bottom: 25px;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo {
     height: 70px;
-    width: auto; 
+    margin-right: 10px;
 }
 
-/* Encabezado y pie de página */
-.encabezado-clinica,
-.pie-clinica {
-    background-color: #0d3b66; /* Azul clínico profundo (contraste > 10:1 con blanco) */
+.encabezado .nav-link {
+    color: #ffffff;
 }
 
-/* Fila 1: Bienvenida */
-.seccion-bienvenida {
+.encabezado .nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Bienvenida */
+.bienvenida {
     background-color: #ffffff;
     border-left: 6px solid #0d3b66;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
 }
 
-.seccion-bienvenida h1,
-.seccion-bienvenida h2 {
+.bienvenida h1,
+.bienvenida h2 {
     color: #0d3b66;
 }
 
-/* Fila 2: Especialidades y preparación (equivalente a tu clase .r2) */
-.r2 {
-    background-color: #e6f2ef; /* Verde menta muy suave */
-    border: 1px solid #b7dcd3;
+.bienvenida h2 {
+    font-size: 20px;
 }
 
-.r2 h2 {
+/* Sección verde de especialidades */
+.verde {
+    background-color: #e6f2ef;
+    border: 1px solid #b7dcd3;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.verde h2 {
     color: #143d30;
 }
 
-/* Lista estilizada */
-.lista-especialidades .list-group-item {
-    background-color: #ffffff;
-    color: #1e293b;
-    border-color: #cbd5e1;
-    font-weight: 500;
-}
-
-.badge-clinica {
-    background-color: #1b4332; /* Verde bosque oscuro con texto blanco */
+.etiqueta {
+    background-color: #1b4332;
     color: #ffffff;
 }
 
-/* Tarjetas de servicios dentro de .r2 */
-.tarjeta-servicio {
+/* Tarjetas de preparación */
+.tarjeta {
     background-color: #ffffff;
     border: 1px solid #cbd5e1;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
 }
 
-.tarjeta-servicio h3 {
+.tarjeta h3 {
     color: #0d3b66;
+    font-size: 20px;
 }
 
-/* Botones con alto contraste */
-.btn-clinica {
+.tarjeta p {
+    font-size: 14px;
+}
+
+/* Botones */
+.boton-azul {
     background-color: #0d3b66;
     color: #ffffff;
-    border: none;
 }
 
-.btn-clinica:hover,
-.btn-clinica:focus {
+.boton-azul:hover {
     background-color: #092947;
     color: #ffffff;
 }
 
-.btn-secundario-clinica {
+.boton-verde {
     background-color: #1b4332;
     color: #ffffff;
-    border: none;
 }
 
-.btn-secundario-clinica:hover,
-.btn-secundario-clinica:focus {
+.boton-verde:hover {
     background-color: #122e22;
     color: #ffffff;
 }
 
-/* Fila 3: Instalaciones (equivalente a tu clase .r3) */
-.r3 {
+/* Instalaciones */
+.instalaciones {
     background-color: #ffffff;
     border: 1px solid #cbd5e1;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    padding: 25px;
+    margin-bottom: 40px;
+    border-radius: 8px;
 }
 
-.r3 h2 {
+.instalaciones h2 {
     color: #0d3b66;
 }
 
-/*Estilos de la agenda de cita*/
-.r6 {
+.instalaciones img {
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+/* Formulario de cita */
+.cita {
     background-color: #ffffff;
     border: 1px solid #cbd5e1;
     border-left: 6px solid #1b4332;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    padding: 25px;
+    margin-bottom: 40px;
+    border-radius: 8px;
 }
 
-    .r6 h2 {
-        color: #0d3b66;
-    }
+.cita h1 {
+    color: #0d3b66;
+    font-size: 26px;
+}
 
-    /* Campos: borde visible y foco con la paleta de la clínica */
-    .r6 .form-control,
-    .r6 .form-select {
-        border-color: #94a3b8;
-        color: #1e293b;
-    }
+.cita label {
+    font-weight: bold;
+}
 
-        .r6 .form-control:focus,
-        .r6 .form-select:focus {
-            border-color: #0d3b66;
-            box-shadow: 0 0 0 0.25rem rgba(13, 59, 102, 0.25);
-        }
+/* Pie de página */
+.pie {
+    background-color: #0d3b66;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
 
-    .r6 .form-check-input:checked {
-        background-color: #0d3b66;
-        border-color: #0d3b66;
-    }
-
-    .r6 .form-check-input:focus {
-        border-color: #0d3b66;
-        box-shadow: 0 0 0 0.25rem rgba(13, 59, 102, 0.25);
-    }
+.pie p {
+    margin: 0;
+    font-size: 14px;
+}
