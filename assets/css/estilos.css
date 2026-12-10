@@ -122,10 +122,33 @@ body {
     color: #0d3b66;
 }
 
-.instalaciones img {
-    margin-bottom: 15px;
+.instalacion {
     border: 1px solid #cbd5e1;
-    border-radius: 6px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.instalacion img {
+    width: 100%;
+    aspect-ratio: 20 / 13;
+    object-fit: cover;
+    display: block;
+}
+
+.instalacion p {
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    margin: 0;
+}
+
+.nombre-azul {
+    background-color: #0d3b66;
+}
+
+.nombre-verde {
+    background-color: #1b4332;
 }
 
 /* Formulario de cita */
@@ -159,3 +182,61 @@ body {
     margin: 0;
     font-size: 14px;
 }
+
+.boton-azul,
+.boton-verde {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.boton-azul:hover,
+.boton-verde:hover {
+    transform: translateY(-2px);
+}
+
+.tarjeta,
+.instalacion {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover,
+.instalacion:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.cita .form-control,
+.cita .form-select {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cita .form-control:focus,
+.cita .form-select:focus {
+    border-color: #0d3b66; box-shadow: 0 0 0 3px rgba(13, 59, 102, 0.15);
+}
+
+@keyframes entrada {
+    from {
+        opacity: 0; transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1; transform: translateY(0);
+    }
+}
+
+.bienvenida {
+    animation: entrada 1s ease both;
+}
+
+.verde {
+    animation: entrada 1s ease 0.2s both;
+}
+
+.instalaciones {
+    animation: entrada 1s ease 0.4s both;
+}
+
+.cita {
+    animation: entrada 1s ease both;
+}
+

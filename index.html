@@ -4,17 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clínica Integral Vitalis</title>
+
+    <!-- Conexión con Bootstrap y nuestra hoja de estilos -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/estilos.css">
 </head>
 <body>
 
+    <!-- Encabezado de la página -->
     <header class="encabezado">
         <div class="container d-flex flex-wrap justify-content-between align-items-center">
+
+            <!-- Logo y nombre de la clínica -->
             <a href="index.html" class="logo-titulo">
                 <img src="assets/images/logo.png" alt="Logo de Clínica Integral Vitalis" class="logo">
                 <span>Clínica Integral Vitalis</span>
             </a>
+
+            <!-- Menú para navegar por la página -->
             <nav>
                 <ul class="nav">
                     <li class="nav-item"><a href="#nosotros" class="nav-link">Nosotros</a></li>
@@ -27,15 +34,18 @@
         </div>
     </header>
 
+    <!-- Contenido principal de la página -->
     <main class="container">
 
-        <!-- Bienvenida -->
+        <!-- Presentación de la clínica -->
         <section id="nosotros" class="bienvenida">
             <div class="row">
                 <div class="col-12">
                     <h1>Cuidado Preventivo y Rehabilitación Física</h1>
                     <p class="lead">Atención médica cercana, diagnósticos oportunos y terapias personalizadas para mejorar tu calidad de vida.</p>
                 </div>
+
+                <!-- Información de la clínica dividida en tres columnas -->
                 <div class="col-md-4">
                     <h2>Enfoque Preventivo</h2>
                     <p>Evaluaciones periódicas para detectar factores de riesgo antes de que afecten tu bienestar diario.</p>
@@ -51,10 +61,11 @@
             </div>
         </section>
 
-        <!-- Especialidades y preparación -->
+        <!-- Sección de especialidades y preparación de citas -->
         <section id="especialidades" class="verde">
             <div class="row">
 
+                <!-- Lista de especialidades y su disponibilidad -->
                 <div class="col-md-4">
                     <h2>Especialidades</h2>
                     <ul class="list-group">
@@ -81,11 +92,15 @@
                     </ul>
                 </div>
 
+                <!-- Información para prepararse antes de una cita -->
                 <div class="col-md-8" id="preparacion">
                     <h2>Preparación Previa para Estudios y Citas</h2>
                     <p>Antes de ir a tu cita, revisa lo que necesitas presionando cada botón:</p>
 
+                    <!-- Tarjetas de preparación -->
                     <div class="row">
+
+                        <!-- Tarjeta de fisioterapia con popover -->
                         <div class="col-sm-6">
                             <div class="tarjeta">
                                 <h3>Sesión de Fisioterapia</h3>
@@ -99,6 +114,7 @@
                             </div>
                         </div>
 
+                        <!-- Tarjeta de check-up con popover -->
                         <div class="col-sm-6">
                             <div class="tarjeta">
                                 <h3>Check-up Preventivo</h3>
@@ -112,6 +128,7 @@
                             </div>
                         </div>
 
+                        <!-- Tarjeta de nutrición con tooltip -->
                         <div class="col-sm-6">
                             <div class="tarjeta">
                                 <h3>Consulta de Nutrición</h3>
@@ -125,6 +142,7 @@
                             </div>
                         </div>
 
+                        <!-- Tarjeta de evaluación postural con tooltip -->
                         <div class="col-sm-6">
                             <div class="tarjeta">
                                 <h3>Evaluación Postural</h3>
@@ -143,9 +161,11 @@
             </div>
         </section>
 
-        <!-- Instalaciones -->
+        <!-- Sección de instalaciones de la clínica -->
         <section id="instalaciones" class="instalaciones">
             <div class="row align-items-center">
+
+                <!-- Descripción, horarios y ubicación -->
                 <div class="col-md-6">
                     <h2>Nuestras Instalaciones y Horarios</h2>
                     <p>Tenemos cubículos privados, área de mecanoterapia equipada y consultorios iluminados para que te sientas tranquilo durante tu visita.</p>
@@ -153,22 +173,42 @@
                     <p><strong>Ubicación:</strong> Av. Bienestar #245, Col. Salud Integral.</p>
                 </div>
 
+                <!-- Imágenes de las instalaciones con sus nombres -->
                 <div class="col-md-6">
-                    <div class="row">
-                        <div class="col-6">
-                            <img src="https://placehold.co/400x260/0d3b66/ffffff?text=Area+Fisioterapia" alt="Área de terapia física y rehabilitación" class="img-fluid">
+                    <div class="row g-3">
+
+                        <!-- Área de fisioterapia -->
+                        <div class="col-sm-6">
+                            <div class="instalacion">
+                                <img src="assets/images/fIsioterapia.png" alt="Área de terapia física y rehabilitación" class="img-fluid">
+                                <p class="nombre-azul">Área de fisioterapia</p>
+                            </div>
                         </div>
-                        <div class="col-6">
-                            <img src="https://placehold.co/400x260/1b4332/ffffff?text=Consultorio+Medico" alt="Consultorio de medicina preventiva" class="img-fluid">
+
+                        <!-- Consultorio médico -->
+                        <div class="col-sm-6">
+                            <div class="instalacion">
+                                <img src="assets/images/consultorio.png" alt="Consultorio de medicina preventiva" class="img-fluid">
+                                <p class="nombre-verde">Consultorio médico</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="row">
-                        <div class="col-6">
-                            <img src="https://placehold.co/400x260/1b4332/ffffff?text=Nutricion+Clinica" alt="Sala de nutrición" class="img-fluid">
+
+                        <!-- Área de nutrición -->
+                        <div class="col-sm-6">
+                            <div class="instalacion">
+                                <img src="assets/images/nutricion.png" alt="Sala de nutrición" class="img-fluid">
+                                <p class="nombre-verde">Nutrición clínica</p>
+                            </div>
                         </div>
-                        <div class="col-6">
-                            <img src="https://placehold.co/400x260/0d3b66/ffffff?text=Recepcion+Clinica" alt="Recepción y sala de espera" class="img-fluid">
+
+                        <!-- Recepción de la clínica -->
+                        <div class="col-sm-6">
+                            <div class="instalacion">
+                                <img src="assets/images/recepcion.png" alt="Recepción y sala de espera" class="img-fluid">
+                                <p class="nombre-azul">Recepción clínica</p>
+                            </div>
                         </div>
+
                     </div>
                 </div>
             </div>
@@ -176,20 +216,23 @@
 
     </main>
 
+    <!-- Pie de página con información del proyecto -->
     <footer class="pie">
         <p>&copy; 2026 Clínica Integral Vitalis - Proyecto de Programación Web 1</p>
     </footer>
 
+    <!-- Librerías necesarias para los componentes de Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
 
     <script>
-        // Activa los popovers y los tooltips de Bootstrap
+        // Activa los popovers de los botones
         const popovers = document.querySelectorAll('[data-bs-toggle="popover"]');
         popovers.forEach(function (el) {
             new bootstrap.Popover(el);
         });
 
+        // Activa los tooltips de los botones
         const tooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
         tooltips.forEach(function (el) {
             new bootstrap.Tooltip(el);
